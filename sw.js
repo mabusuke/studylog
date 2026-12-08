@@ -1,6 +1,6 @@
 // オフラインでも開けるようにするための仕組み（Service Worker）
 // アプリを更新したら、下の VERSION の数字を1つ上げてください
-const VERSION = 'studylog-v1';
+const VERSION = 'studylog-v3';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-180.png'];
 
 self.addEventListener('install', e => {
